@@ -1,0 +1,119 @@
+:root {
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #ecf2ff;
+  background: radial-gradient(circle at top right, #23397a 0%, #0b1126 50%, #050914 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  width: min(1120px, 92vw);
+  margin: 0 auto;
+  padding: 3.5rem 0 2.5rem;
+}
+
+.hub {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.hero {
+  display: grid;
+  gap: 1rem;
+  max-width: 760px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: #8cb4ff;
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin: 0;
+  color: #bfd2ff;
+  max-width: 62ch;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  text-decoration: none;
+  color: inherit;
+  padding: 1.15rem;
+  border: 1px solid rgba(169, 196, 255, 0.2);
+  border-radius: 14px;
+  background: linear-gradient(160deg, rgba(18, 34, 74, 0.72), rgba(11, 20, 43, 0.72));
+  backdrop-filter: blur(8px);
+  min-height: 190px;
+  display: grid;
+  align-content: start;
+  gap: 0.7rem;
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.card:hover,
+.card:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgba(168, 205, 255, 0.65);
+  box-shadow: 0 12px 28px rgba(16, 53, 126, 0.28);
+  outline: none;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 0;
+  color: #bfd1ff;
+  font-size: 0.93rem;
+}
+
+.card span {
+  margin-top: auto;
+  font-weight: 600;
+  color: #99e1ff;
+  font-size: 0.9rem;
+}
+
+footer {
+  color: #95a7d6;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 640px) {
+  #root {
+    padding-top: 2.5rem;
+  }
+
+  .hub {
+    gap: 1.8rem;
+  }
+}
